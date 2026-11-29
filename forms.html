@@ -1,0 +1,63 @@
+<!-- INPUT TAG
+  purpose: used within a <form> element to collect user input
+    self-closing: the <input>tag is self-closing doesnt require a closing tage.
+    attributes: common attributes are name,value,placeholder,and required
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        username:<input type="text" placeholder="email "required ><br>
+       password: <input type="password  "> 
+    </form>
+    <hr>
+    <form action="/contact-me">
+        username:<input type="text" placeholder="email "required ><br>
+       password: <input type="password  "> 
+       <input type="submit">
+    </form> 
+    <hr>
+    <form action="/contact-me">
+        <label for="email">username:</label>
+        <input type="text" id ="email" placeholder="email "required ="true"><br>
+
+         <label for="user_password"> password: </label>
+       <input id ="user_password" type="password"> <br>
+       <input type="submit">
+    </form> <hr>
+    <from action="/contact-me">
+    Data:  <input type ="date"><br>
+    File: <input type="file"><br>
+    color: <input type ="color"><br>
+    Range : <input type="range" ><br>
+    button: <input type="button" value="button"><br>
+    submit: <input type="submit">
+
+    </from>
+
+</body>
+</html>
+<!-- purpose: specifies the URL to which the form data should be 
+ sent when submitted
+ default: if not specified, the forms will be submitted
+ to the current pages URL
+ server-side :usually points to a server-side script(like PHP ,PYTHON etc..)
+ that processes the forms data -->
+
+
+ <!--name and value property 
+ name: property:- ID for Data:identifies forms elements when
+ submitting.
+ unique:should be unique to each elements for clarity
+ Value: property:- Default data: sets inital values for input elements
+ Sent to server:- this is the data sent when forms is submitted-->
+
+ <!--LABEL TAG
+ purpose: adds a text description to forms elemets.
+ for attributes: connects the label to specific forms elements using the elements id.
+ -->
